@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "بەڕێوەبردنی پارە",
+  "short_name": "پارە",
+  "description": "تۆمارکردنی پارە و خەرجی، پاشەکەوت، قەرز و ڕاپۆرتی مانگانە. بێ ئینتەرنێت کار دەکات.",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060f",
+  "theme_color": "#07060f",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
